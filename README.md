@@ -16,3 +16,9 @@ The repository currently contains the following algorithms:
 * **Deep-Recurrent-Q-Network** - An implementation of a Deep Recurrent Q-Network which can solve reinforcement learning problems involving partial observability.
 * **Q-Exploration** - An implementation of DQN containing multiple action-selection strategies for exploration. Strategies include: greedy, random, e-greedy, Boltzmann, and Bayesian Dropout.
 * **A3C-Doom** - An implementation of Asynchronous Advantage Actor-Critic (A3C) algorithm. It utilizes multiple agents to collectively improve a policy. This implementation can solve RL problems in 3D environments such as VizDoom challenges.
+
+## License scope
+
+[MITNC-1.0](LICENSE-jgustave) applies only to any copyrightable original
+contributions by jgustave in the Python 3 compatibility and typo fixes on
+this fork’s `small` branch. The upstream material retains its [MIT license](LICENSE).
